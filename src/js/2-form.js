@@ -1,6 +1,7 @@
 const form = document.querySelector('.feedback-form');
-const emailInput = document.querySelector('.form-email');
-const messageInput = document.querySelector('.form-textarea');
+
+const emailInput = form.elements.email;
+const messageInput = form.elements.message;
 
 const storageKey = 'feedback-form-state';
 
